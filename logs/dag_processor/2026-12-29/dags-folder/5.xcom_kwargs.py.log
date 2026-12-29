@@ -344,3 +344,6 @@
 {"timestamp":"2026-12-29T19:52:23.871463Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/5.xcom_kwargs.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":583}
 {"timestamp":"2026-12-29T19:52:54.321770Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/5.xcom_kwargs.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":583}
 {"timestamp":"2026-12-29T19:53:24.683946Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/5.xcom_kwargs.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":583}
+{"timestamp":"2026-12-29T19:53:55.238200Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/5.xcom_kwargs.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":583}
+{"timestamp":"2026-12-29T19:54:25.723640Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/5.xcom_kwargs.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":583}
+{"timestamp":"2026-12-29T19:54:56.072649Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/5.xcom_kwargs.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":583}
